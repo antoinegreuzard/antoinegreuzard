@@ -1,10 +1,10 @@
-# Antoine Greuzard - PHP Web Developer
+# Antoine Greuzard - Lead Developer PHP
 
 ![Badge - PHP Developer](https://img.shields.io/badge/PHP-Developer-orange)
 ![Badge - 8 Years Experience](https://img.shields.io/badge/Experience-8%20Years-orange)
 ![Badge - 100+ Projects](https://img.shields.io/badge/Projects-100%2B-green)
 
-Hello! I'm **Antoine Greuzard**, a PHP Web Developer with a passion for crafting sophisticated and scalable web solutions. My decade of experience has seen me collaborate with various teams to deliver over 100 projects successfully. I have a deep understanding and expertise in a wide range of technologies, including Laravel, WordPress, Symfony, Vue.js, React, Next.js, Django, and SASS, among others.
+Hello! I'm **Antoine Greuzard**, a Lead Developer with a passion for crafting sophisticated and scalable web solutions. My decade of experience has seen me collaborate with various teams to deliver over 100 projects successfully. I have a deep understanding and expertise in a wide range of technologies, including Laravel, WordPress, Symfony, Vue.js, React, Next.js, Django, and SASS, among others.
 
 ## Wide-Ranging Expertise
 
